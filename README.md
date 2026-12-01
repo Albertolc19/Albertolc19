@@ -33,17 +33,17 @@ He organizado los ejercicios y prácticas realizados durante primero y segundo d
 
 | Repositorio | Contenido |
 |---|---|
-| Java | Programación orientada a objetos y ejercicios de programación. |
-| Spring Boot | API REST, CRUD, DTO, servicios, repositorios y relaciones entre entidades. |
-| JavaScript | Funciones, objetos, eventos y manipulación del DOM. |
-| HTML y CSS | Diseño de interfaces y maquetación web. |
+| [Java](https://github.com/Albertolc19/java-daw) | Programación orientada a objetos y ejercicios de programación. |
+| [Spring Boot](https://github.com/Albertolc19/spring-boot-daw) | API REST, CRUD, DTO, servicios, repositorios y relaciones entre entidades. |
+| [JavaScript](https://github.com/Albertolc19/javascript-daw-portfolio) | Funciones, objetos, eventos y manipulación del DOM. |
+| [HTML y CSS](https://github.com/Albertolc19/html-css-daw-portfolio) | Diseño de interfaces y maquetación web. |
 | [Node.js y JSON](https://github.com/Albertolc19/nodejs-json-daw) | Manipulación de archivos y tratamiento de datos. |
 | [MongoDB](https://github.com/Albertolc19/mongodb-daw) | Bases de datos NoSQL y operaciones sobre documentos. |
 | SQL | Bases de datos relacionales y consultas. |
-| Linux y despliegue web | Configuración de servidores Apache, Nginx y DNS. |
+| [Linux y despliegue web](https://github.com/Albertolc19/linux-despliegue-web) | Prácticas de servidores Linux; incluye una memoria resumida de LAMP. |
 | XML | Lenguajes de marcas y datos estructurados. |
 
-Los repositorios enlazados ya están disponibles públicamente. El resto sigue en revisión.
+Los repositorios enlazados ya están disponibles públicamente. Las prácticas de JavaScript y HTML/CSS se publican sin fotografías de terceros. Los materiales de SQL y XML siguen pendientes de revisión y publicación.
 
 ## Mis objetivos
 
