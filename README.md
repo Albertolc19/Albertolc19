@@ -24,8 +24,8 @@ Me considero una persona responsable, comprometida, perfeccionista y con iniciat
 | [SecurePass Analyzer](https://github.com/Albertolc19/securepass-analyzer) | Analizador de fortaleza y generador de contraseñas. |
 | [Visualizador de Algoritmos](https://github.com/Albertolc19/visualizador-algoritmos) | Visualización del funcionamiento de diferentes algoritmos de ordenación. |
 | [Simulador de Probabilidades](https://github.com/Albertolc19/simulador-probabilidades) | Simulación de experimentos aleatorios mediante Python. |
-| Gestor de Gastos (privado, pendiente de revisión) | Aplicación de gestión económica con Spring Boot y MySQL. |
-| EduMatch Asturias (privado, pendiente de revisión) | Plataforma de orientación académica. Proyecto de fin de ciclo en desarrollo. |
+| [Gestor de Gastos](https://github.com/Albertolc19/gestor-gastos) | Aplicación de gestión económica con Spring Boot y MySQL. |
+| [EduMatch Asturias](https://github.com/Albertolc19/edumatch-asturias) | Plataforma de orientación académica. Proyecto de fin de ciclo en desarrollo. |
 
 ## Trabajos académicos — DAW
 
@@ -37,13 +37,13 @@ He organizado los ejercicios y prácticas realizados durante primero y segundo d
 | Spring Boot | API REST, CRUD, DTO, servicios, repositorios y relaciones entre entidades. |
 | JavaScript | Funciones, objetos, eventos y manipulación del DOM. |
 | HTML y CSS | Diseño de interfaces y maquetación web. |
-| Node.js y JSON | Manipulación de archivos y tratamiento de datos. |
-| MongoDB | Bases de datos NoSQL y operaciones sobre documentos. |
+| [Node.js y JSON](https://github.com/Albertolc19/nodejs-json-daw) | Manipulación de archivos y tratamiento de datos. |
+| [MongoDB](https://github.com/Albertolc19/mongodb-daw) | Bases de datos NoSQL y operaciones sobre documentos. |
 | SQL | Bases de datos relacionales y consultas. |
 | Linux y despliegue web | Configuración de servidores Apache, Nginx y DNS. |
 | XML | Lenguajes de marcas y datos estructurados. |
 
-Estos repositorios están en privado mientras reviso su contenido antes de publicarlos.
+Los repositorios enlazados ya están disponibles públicamente. El resto sigue en revisión.
 
 ## Mis objetivos
 
